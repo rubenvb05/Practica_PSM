@@ -55,4 +55,16 @@ public class PartidaAhorcado {
         return MAX_ERRORES;
     }
     
+    public boolean haGanado(){
+        return new String(progreso).equals(palabraSecreta);
+    }
+    
+    public boolean haPerdido() {
+        return errores >= MAX_ERRORES;
+    }
+    
+    public boolean estaTerminada(){
+        return haGanado() || haPerdido();
+    }
+    
 }
