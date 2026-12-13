@@ -28,4 +28,15 @@ public class PartidaAhorcado {
     public String getPalabraSecreta(){
     return palabraSecreta;
     }
+    
+    public boolean probarLetra(char letra){
+        boolean acierto=false;
+        for(int i=0;i<palabraSecreta.length();i++){
+            if(palabraSecreta.charAt(i)==letra){
+                progreso[i]=letra;
+                acierto=true;
+            }
+        }
+    return acierto;
+    }
 }
