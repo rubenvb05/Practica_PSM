@@ -20,7 +20,7 @@ public class PartidaAhorcado {
     
     public String getPalabraFormateada(){
         StringBuilder sb= new StringBuilder();
-        for(int i=0;i<progreso.length-1;i++){
+        for(int i=0;i<progreso.length;i++){
             sb.append(progreso[i]);
             if(i<progreso.length-1){
                 sb.append(' ');
@@ -35,6 +35,7 @@ public class PartidaAhorcado {
     
     public boolean probarLetra(char letra){
         boolean acierto=false;
+        letra = Character.toUpperCase(letra);
         for(int i=0;i<palabraSecreta.length();i++){
             if(palabraSecreta.charAt(i)==letra){
                 progreso[i]=letra;
