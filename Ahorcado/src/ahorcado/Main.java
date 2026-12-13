@@ -9,11 +9,16 @@ public class Main {
         BancoPalabras banco = new BancoPalabras();
         String palabra = banco.seleccionarPalabraAleatoria();
         PartidaAhorcado partida = new PartidaAhorcado(palabra);
+        
+        DibujoAhorcado dibujo = new DibujoAhorcado();
 
         System.out.println("===JUEGO DEL AHORCADO===");
 
         boolean jugando = true;
         while (jugando) {
+            System.out.println("\n" + dibujo.obtenerDibujo(partida.getErrores()));
+            System.out.println("Errores: " + partida.getErrores() + "/" + partida.getMaxErrores());
+            
             System.out.println("\nPalabra: " + partida.getPalabraFormateada());
             System.out.println("Introduce una letra (o un 0 para salir): ");
             String entrada = scanner.nextLine().trim();

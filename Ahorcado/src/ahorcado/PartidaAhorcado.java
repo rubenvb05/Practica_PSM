@@ -8,10 +8,14 @@ public class PartidaAhorcado {
     private final String palabraSecreta;
     private final char[] progreso;
     
+    private static final int MAX_ERRORES=6;
+    private int errores;
+    
     public PartidaAhorcado(String palabraSecreta){
         this.palabraSecreta = palabraSecreta.toUpperCase();
         this.progreso = new char[this.palabraSecreta.length()];
         Arrays.fill(this.progreso, '_');
+        this.errores=0;
     }
     
     public String getPalabraFormateada(){
@@ -37,6 +41,18 @@ public class PartidaAhorcado {
                 acierto=true;
             }
         }
+        if(!acierto){
+            errores++;
+        }
     return acierto;
     }
+    
+    public int getErrores() {
+        return errores;
+    }
+
+    public int getMaxErrores() {
+        return MAX_ERRORES;
+    }
+    
 }
