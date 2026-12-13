@@ -14,19 +14,17 @@ public class Main {
 
         System.out.println("===JUEGO DEL AHORCADO===");
 
-        boolean jugando = true;
-        while (jugando) {
+
+        while (!partida.estaTerminada()) {
             System.out.println("\n" + dibujo.obtenerDibujo(partida.getErrores()));
             System.out.println("Errores: " + partida.getErrores() + "/" + partida.getMaxErrores());
             
             System.out.println("\nPalabra: " + partida.getPalabraFormateada());
-            System.out.println("Introduce una letra (o un 0 para salir): ");
+            System.out.println("Introduce una letra: ");
             String entrada = scanner.nextLine().trim();
 
-            if (entrada.equals("0")) {
-                jugando = false;
-            } else if (entrada.length() != 1 || !Character.isLetter(entrada.charAt(0))) {
-                System.out.println("Por favor, introduce solo una letra");
+            if (entrada.length()!=1 || !Character.isLetter(entrada.charAt(0))) {
+                System.out.println("Por favor, introduce solo una letra");                
             } else {
                 char letra = entrada.charAt(0);
                 if (partida.probarLetra(letra)) {
@@ -35,6 +33,14 @@ public class Main {
                     System.out.println("Letra equivocada");
                 }
             }
+        }
+        System.out.println("\n" + dibujo.obtenerDibujo(partida.getErrores()));                
+        System.out.println("Palabra: " + partida.getPalabraFormateada());
+        
+        if(partida.haGanado()){
+            System.out.println("\nHas adivinado la palabra: " + partida.getPalabraSecreta());
+        } else{
+            System.out.println("\nHas perdido. La palabra era: " + partida.getPalabraSecreta());
         }
         scanner.close();
     }
