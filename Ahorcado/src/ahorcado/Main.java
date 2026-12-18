@@ -46,21 +46,27 @@ public class Main {
 
         CompeticionAhorcado competicion = new CompeticionAhorcado(j1, j2);
         DibujoAhorcado dibujo = new DibujoAhorcado();
-        String continuar = "S";
 
-        while (continuar.equalsIgnoreCase("S")) {
+        System.out.println("\n=== COMPETICION AL MEJOR DE 5 ===");
+
+        while (!competicion.haTerminado()) {
             System.out.println("\n--- RONDA " + competicion.getRondaActual() + " ---");
+            System.out.println("Marcador actual: " + competicion.getMarcador());
             System.out.println("Propone palabra: " + competicion.getJugadorQuePropone());
             System.out.println("Adivina: " + competicion.getJugadorQueAdivina());
 
             String palabra = leerPalabraOculta(scanner, competicion.getJugadorQuePropone());
             PartidaAhorcado partida = new PartidaAhorcado(palabra);
-            jugarRonda(scanner, partida, dibujo);
+            boolean adivinada = jugarRonda(scanner, partida, dibujo);
 
-            competicion.siguienteRonda();
-            System.out.print("\n¿Jugar otra ronda alternando roles? (S/N): ");
-            continuar = scanner.nextLine().trim();
+            String ganadorRonda = competicion.registrarResultadoRonda(adivinada);
+            System.out.println("Punto para: " + ganadorRonda);
+            System.out.println("Marcador: " + competicion.getMarcador());
         }
+
+        System.out.println("\n=== FIN DE LA COMPETICION ===");
+        System.out.println("Marcador final: " + competicion.getMarcador());
+        System.out.println("Ganador: " + competicion.getGanador());
     }
 
     private static String leerPalabraOculta(Scanner scanner, String nombreProponente) {
