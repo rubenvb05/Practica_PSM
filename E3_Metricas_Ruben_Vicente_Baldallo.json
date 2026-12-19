@@ -1,0 +1,185 @@
+{
+  "schema_version": "PSM-CMEPPS-2026-E3",
+  "project_metadata": {
+    "student_id": "Rubén Vicente Baldallo",
+    "repository_url": "https://github.com/rubenvb05/Practica_PSM",
+    "loc_counting_criterion": "Líneas físicas efectivas de código Java sin comentarios ni líneas en blanco en los ficheros .java de Ahorcado/src, aplicado de forma constante en v1.0 y v1.1."
+  },
+  "metric_mapping_from_e1": [
+    {
+      "e1_original_name": "Minutos estimados totales por versión (3.1)",
+      "canonical_metric_id": "PLAN_EFFORT_ESTIMATED",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Minutos reales totales por versión (3.1)",
+      "canonical_metric_id": "PLAN_EFFORT_ACTUAL",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Issues previstas (3.4)",
+      "canonical_metric_id": "PLAN_ISSUES_COMMITTED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Issues cerradas en plazo (3.4)",
+      "canonical_metric_id": "PLAN_ISSUES_COMPLETED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Tiempo de ciclo / cycle time por Issue (3.4)",
+      "canonical_metric_id": "PLAN_UNIT_CYCLE_TIME",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "Minutos reales de cada una de las seis fases PSP (3.1)",
+      "canonical_metric_id": "RES_EFFORT_BY_PHASE",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Líneas de Java sin comentarios ni líneas en blanco por versión (3.3)",
+      "canonical_metric_id": "SIZE_LOC_TOTAL",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "Líneas añadidas o cambiadas contadas con el mismo criterio (3.3)",
+      "canonical_metric_id": "SIZE_LOC_DELTA",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "Número de clases por versión (3.3)",
+      "canonical_metric_id": "SIZE_CLASSES_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Número de métodos y constructores por versión (3.3)",
+      "canonical_metric_id": "SIZE_METHODS_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Defectos metidos en cada fase PSP (3.2)",
+      "canonical_metric_id": "QUAL_DEFECTS_INJECTED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Defectos arreglados en cada fase PSP (3.2)",
+      "canonical_metric_id": "QUAL_DEFECTS_REMOVED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Fallos de regresión en v1.1 al repasar v1.0 - Issue #9 (3.2)",
+      "canonical_metric_id": "QUAL_REGRESSION_DEFECTS",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Error porcentual firmado de estimación (3.1)",
+      "canonical_metric_id": "PERF_ESTIMATION_ERROR_SIGNED",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Datos de cada Release con etiqueta, fecha y commit (3.4)",
+      "canonical_metric_id": "TECH_RELEASE_INFO",
+      "unit": "metadata"
+    }
+  ],
+  "increments": {
+    "v1.0": {
+      "release_tag": "v1.0",
+      "release_url": "https://github.com/rubenvb05/Practica_PSM/releases/tag/v1.0",
+      "release_date": "2026-12-13T22:39:12Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 120,
+        "PLAN_EFFORT_ACTUAL": 99,
+        "PLAN_ISSUES_COMMITTED": 4,
+        "PLAN_ISSUES_COMPLETED": 4,
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 15,
+          "design": 8,
+          "code": 58,
+          "compile": 0,
+          "test": 13,
+          "postmortem": 5
+        },
+        "SIZE_LOC_TOTAL": 171,
+        "SIZE_LOC_DELTA": 171,
+        "SIZE_CLASSES_COUNT": 4,
+        "SIZE_METHODS_COUNT": 13,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 2,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 2
+        },
+        "QUAL_REGRESSION_DEFECTS": null,
+        "PERF_ESTIMATION_ERROR_SIGNED": -17.5,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.0",
+          "date": "2026-12-13T22:39:12Z",
+          "commit": "c85e718"
+        }
+      },
+      "custom_metrics": {
+        "avg_loc_per_class": 42.75,
+        "avg_methods_per_class": 3.25
+      }
+    },
+    "v1.1": {
+      "release_tag": "v1.1",
+      "release_url": "https://github.com/rubenvb05/Practica_PSM/releases/tag/v1.1",
+      "release_date": "2026-12-19T03:06:09Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 75,
+        "PLAN_EFFORT_ACTUAL": 74,
+        "PLAN_ISSUES_COMMITTED": 5,
+        "PLAN_ISSUES_COMPLETED": 5,
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 3,
+          "design": 13,
+          "code": 42,
+          "compile": 1,
+          "test": 9,
+          "postmortem": 6
+        },
+        "SIZE_LOC_TOTAL": 340,
+        "SIZE_LOC_DELTA": 170,
+        "SIZE_CLASSES_COUNT": 5,
+        "SIZE_METHODS_COUNT": 29,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 1,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 1,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_REGRESSION_DEFECTS": 0,
+        "PERF_ESTIMATION_ERROR_SIGNED": -1.33,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.1",
+          "date": "2026-12-19T03:06:09Z",
+          "commit": "6925693"
+        }
+      },
+      "custom_metrics": {
+        "avg_loc_per_class": 68.0,
+        "avg_methods_per_class": 5.8
+      }
+    }
+  }
+}
