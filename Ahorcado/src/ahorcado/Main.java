@@ -96,6 +96,9 @@ public class Main {
         while (!partida.estaTerminada()) {
             System.out.println("\n" + dibujo.obtenerDibujo(partida.getErrores()));
             System.out.println("Errores: " + partida.getErrores() + "/" + partida.getMaxErrores());
+            if (!partida.getLetrasUsadas().isEmpty()) {
+                System.out.println("Letras usadas: " + partida.getLetrasUsadas());
+            }
 
             System.out.println("\nPalabra: " + partida.getPalabraFormateada());
             System.out.println("Introduce una letra: ");
@@ -105,7 +108,9 @@ public class Main {
                 System.out.println("Por favor, introduce solo una letra");
             } else {
                 char letra = entrada.charAt(0);
-                if (partida.probarLetra(letra)) {
+                if (partida.letraYaIntroducida(letra)) {
+                    System.out.println("Esa letra ya la has introducido. No consume intento.");
+                } else if (partida.probarLetra(letra)) {
                     System.out.println("Letra acertada");
                 } else {
                     System.out.println("Letra equivocada");
